@@ -6,7 +6,7 @@ Most of my work lives in private org repos, so the short version:
 
 **I build AI tooling that multiplies a test team.** Core contributor to our test team's AI testing platform built on Claude Code — 80+ skills and 30 specialist agents that analyze PRs, run browser-based beta tests, triage bugs, and generate Playwright tests. Sole author of an adversarial browser-QA agent that boots a PR beside its base branch and attacks the change in a real browser, gated by a scored evaluation suite — 100% recall and precision at baseline. I test my tests.
 
-## Off the clock, same tools, lower stakes
+## Off the Clock projects: 
 
 | Project | What it is |
 |---|---|
@@ -16,6 +16,6 @@ Most of my work lives in private org repos, so the short version:
 | [worn-zmk](https://github.com/KWedey/worn-zmk) | Layout for my 50-key split keyboard, with an [interactive keymap](https://kwedey.github.io/worn-zmk/keymap.html) |
 | [TTRPG Stats](https://gitlab.com/local-projects4043846/dnd_website) (GitLab) | D&D character builder I co-build with Trevor Von Seggern (React, Vite, TanStack Query). I wrote most of its test suite, the monster-stat heatmaps, and the inventory and filter UI |
 
-**Toolbox:** Playwright · TypeScript · Python · Claude Code · Codex · GitHub Actions · Datadog · Postman
+**Toolbox:** Playwright · TypeScript · AGY · Claude Code · Codex · GitHub Actions · Datadog · Postman
 
 🏔️ Colorado · [LinkedIn](https://www.linkedin.com/in/kyle-wederquist/) · kjwedey@gmail.com
